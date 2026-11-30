@@ -1,0 +1,14 @@
+实验日期：2026-12-01；仅临时教学数据
+macOS-27.2.1-arm64-arm-64bit-Mach-O 3.13.7 3.50.4
+git version 2.55.0
+WORKTREE main: base
+WORKTREE A: agent A
+WORKTREE B: agent B
+重复检出同一分支 exit: 128
+合并同一行的两项修改 exit: 1
+存在冲突标记: True
+SQLITE journal_mode: wal
+SQLITE 原库已提交行数: 3
+SQLITE 只复制主文件行数: 0
+SQLITE backup后重新打开行数: 3
+SQLITE integrity_check: ok
