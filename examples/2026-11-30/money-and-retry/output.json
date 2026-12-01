@@ -1,0 +1,42 @@
+{
+  "run_at": "2026-12-01T12:11:15.516606+08:00",
+  "python": "3.13.7",
+  "os": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "money": {
+    "float_sum": 0.30000000000000004,
+    "float_round_2_675": 2.67,
+    "decimal_from_float": "2.67499999999999982236431605997495353221893310546875",
+    "decimal_from_text": "2.675",
+    "decimal_half_up": "2.68",
+    "decimal_half_even_2_665": "2.66",
+    "decimal_half_up_2_665": "2.67",
+    "json_decimal": "2.675",
+    "integer_cents_sum": 30
+  },
+  "retry": [
+    {
+      "mode": "plain",
+      "attempt": 1,
+      "client": "RemoteDisconnected",
+      "server_created": 1
+    },
+    {
+      "mode": "plain",
+      "attempt": 2,
+      "client": "RemoteDisconnected",
+      "server_created": 2
+    },
+    {
+      "mode": "keyed",
+      "attempt": 1,
+      "client": "RemoteDisconnected",
+      "server_created": 1
+    },
+    {
+      "mode": "keyed",
+      "attempt": 2,
+      "client": "200 {\"receipt\": 1}",
+      "server_created": 1
+    }
+  ]
+}
