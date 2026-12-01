@@ -1,0 +1,24 @@
+{
+  "python": "3.13.7",
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "requests": [
+    {
+      "step": "first",
+      "status": 200,
+      "body_bytes": 26,
+      "etag": "\"3701d18c135e524f\""
+    },
+    {
+      "step": "unchanged",
+      "status": 304,
+      "body_bytes": 0,
+      "etag": "\"3701d18c135e524f\""
+    },
+    {
+      "step": "updated",
+      "status": 200,
+      "body_bytes": 34,
+      "etag": "\"2f1739f5e9cb2987\""
+    }
+  ]
+}

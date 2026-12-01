@@ -1,0 +1,13 @@
+{
+  "python": "3.13.7",
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "utc": "2026-11-28T23:30:00+00:00",
+  "shanghai": "2026-11-29T07:30:00+08:00",
+  "utc_date": "2026-11-28",
+  "business_date": "2026-11-29",
+  "same_timestamp": true,
+  "replace_result": "2026-11-28T23:30:00+08:00",
+  "replace_shift_seconds": -28800.0,
+  "fold_0_utc": "2020-11-01T08:30:00+00:00",
+  "fold_1_utc": "2020-11-01T09:30:00+00:00"
+}
