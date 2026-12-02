@@ -1,0 +1,62 @@
+{
+  "environment": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "python": "3.13.7",
+  "runs": [
+    {
+      "command": [
+        "uvx",
+        "--from",
+        "ty==1.0.0",
+        "ty",
+        "--version"
+      ],
+      "exit_code": 0,
+      "stdout": "ty 1.0.0 (e0e69c2f6 2026-12-01)\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "uvx",
+        "--from",
+        "ty==1.0.0",
+        "ty",
+        "check",
+        "source/2026-12-02/experiments/order_bad.py"
+      ],
+      "exit_code": 1,
+      "stdout": "error[invalid-typed-dict-key]: Unknown key \"total_cent\" for TypedDict `Order`\n --> source/2026-12-02/experiments/order_bad.py:7:18\n  |\n7 |     return order[\"total_cent\"]\n  |            ----- ^^^^^^^^^^^^ Did you mean \"total_cents\"?\n  |            |\n  |            TypedDict `Order`\nhelp: Replace with \"total_cents\"\n  |\n6 | def payable(order: Order) -> int:\n  -     return order[\"total_cent\"]\n7 +     return order[\"total_cents\"]\n8 |\n  |\nnote: This is an unsafe fix and may change runtime behavior\n\nFound 1 diagnostic\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "python3",
+        "source/2026-12-02/experiments/order_bad.py"
+      ],
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/Users/mesay/AI/wechat-daily-desk/source/2026-12-02/experiments/order_bad.py\", line 9, in <module>\n    print(payable({\"total_cents\": 1299}))\n          ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/mesay/AI/wechat-daily-desk/source/2026-12-02/experiments/order_bad.py\", line 7, in payable\n    return order[\"total_cent\"]\n           ~~~~~^^^^^^^^^^^^^^\nKeyError: 'total_cent'\n"
+    },
+    {
+      "command": [
+        "uvx",
+        "--from",
+        "ty==1.0.0",
+        "ty",
+        "check",
+        "source/2026-12-02/experiments/order_good.py"
+      ],
+      "exit_code": 0,
+      "stdout": "All checks passed!\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "python3",
+        "source/2026-12-02/experiments/order_good.py"
+      ],
+      "exit_code": 0,
+      "stdout": "1299\n",
+      "stderr": ""
+    }
+  ]
+}
