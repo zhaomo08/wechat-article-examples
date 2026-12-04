@@ -1,0 +1,19 @@
+macOS-27.2.1-arm64-arm-64bit-Mach-O
+git version 2.55.0
+[
+  {
+    "format": "sha1",
+    "oid": "acb9be5681889540da403a59b38d81df7d7e6578",
+    "length": 40,
+    "legacy_regex": true,
+    "git_verify": true
+  },
+  {
+    "format": "sha256",
+    "oid": "7163099e11d1cf9309b9e9b7d188e45dbd50360f046191e75c22a0848347c060",
+    "length": 64,
+    "legacy_regex": false,
+    "git_verify": true
+  }
+]
+PASS: 40/64 lengths; legacy validator rejects SHA-256; Git resolves both
