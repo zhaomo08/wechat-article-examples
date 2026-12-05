@@ -1,0 +1,16 @@
+[
+  {
+    "case": "smoke",
+    "test_exit_code": 0,
+    "line_coverage": 100.0,
+    "actual": 130,
+    "expected": "int"
+  },
+  {
+    "case": "business",
+    "test_exit_code": 1,
+    "line_coverage": 100.0,
+    "actual": 130,
+    "expected": 110
+  }
+]
