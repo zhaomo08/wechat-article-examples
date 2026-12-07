@@ -1,0 +1,20 @@
+{
+  "python": "3.13.7",
+  "sqlite": "3.50.4",
+  "cases": [
+    {
+      "version_check": false,
+      "first_rows": 1,
+      "stale_rows": 1,
+      "final_body": "limit=150",
+      "final_version": 6
+    },
+    {
+      "version_check": true,
+      "first_rows": 1,
+      "stale_rows": 0,
+      "final_body": "limit=200",
+      "final_version": 5
+    }
+  ]
+}
