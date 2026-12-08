@@ -1,0 +1,9 @@
+$ sqlite3 --runtests orders.sql
+orders.sql               tests     2
+TOTAL                    tests     2   errors     0   scripts     1
+exit=0
+
+$ sqlite3 --runtests orders-broken.sql
+orders-broken.sql        tests     2   errors     1
+TOTAL                    tests     2   errors     1   scripts     1
+exit=1
