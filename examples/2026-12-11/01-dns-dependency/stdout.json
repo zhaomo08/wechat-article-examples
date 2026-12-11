@@ -1,0 +1,23 @@
+{
+  "python": "3.13.7",
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "scope": "教学：替换当前进程域名解析函数，不访问1.1.1.1，不修改系统DNS",
+  "results": [
+    {
+      "case": "正常解析",
+      "http": 200,
+      "body": "{\"ok\":true}"
+    },
+    {
+      "case": "解析器返回失败",
+      "error_type": "gaierror",
+      "error": "[Errno 4] teaching DNS failure"
+    },
+    {
+      "case": "显式指定本机IP",
+      "http": 200,
+      "body": "{\"ok\":true}"
+    }
+  ],
+  "assertions": "passed"
+}
